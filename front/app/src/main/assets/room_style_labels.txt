@@ -1,0 +1,8 @@
+minimal
+natural
+modern
+nordic
+vintage
+industrial
+cozy
+colorful

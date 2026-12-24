@@ -1,0 +1,44 @@
+# Local configuration
+application.yml
+application.yaml
+application.properties
+application-local.*
+secrets.yml
+secrets.yaml
+local.properties
+google-services.json
+firebase-key.json
+*adminsdk*.json
+*service-account*.json
+.env
+.env.*
+!.env.example
+# Credentials
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+keystore.properties
+# Generated files
+target/
+build/
+.gradle/
+.idea/
+*.log
+*.apk
+*.aab
+*.jar
+!front/gradle/wrapper/gradle-wrapper.jar
+
+# Private recordings
+/docs/IMG/ar-entry.gif
+/docs/IMG/lighting.gif
+/docs/IMG/nearby.gif
+/docs/IMG/nfc-ar.gif
+/docs/IMG/pickup-order.gif
+/docs/IMG/pickup-stock.gif
+/docs/IMG/reviews.gif
+/docs/IMG/room-style.gif
+/docs/IMG/retry-style.gif
+/docs/IMG/stock-alert.gif

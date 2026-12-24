@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: roomit-backend
+  config:
+    import: optional:classpath:secrets.yml
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/roomit?useSSL=false&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    username: +v+
+    password: +v+
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    show-sql: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: +v+
+  expiration: 86400000  # 24 hours
+
+springdoc:
+  default-produces-media-type: application/json
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+
+gpt:
+  base-url: "${GPT_BASE_URL:}"
+  model: gpt-5.4-mini
