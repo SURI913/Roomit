@@ -2,7 +2,7 @@
 
 # Roomit · 루밋
 
-[GitHub @SURI913](https://github.com/SURI913) · [Roomit Repository](https://github.com/SURI913/Roomit) · [Roomit Notion](https://app.notion.com/p/moro913/Roomit-bf89ecf95b7182ec824781f26e73b95e?source=copy_link)
+[Roomit Notion](https://app.notion.com/p/moro913/Roomit-bf89ecf95b7182ec824781f26e73b95e?source=copy_link)
 
 **사기 전에 내 방에 놓아보는 가구 쇼핑 앱**
 
