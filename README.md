@@ -2,6 +2,8 @@
 
 # Roomit · 루밋
 
+[GitHub @SURI913](https://github.com/SURI913) · [Roomit Repository](https://github.com/SURI913/Roomit) · [Roomit Notion](https://app.notion.com/p/moro913/Roomit-bf89ecf95b7182ec824781f26e73b95e?source=copy_link)
+
 **사기 전에 내 방에 놓아보는 가구 쇼핑 앱**
 
 쇼룸에서 본 조명이 침대와 책상 사이에 들어갈까? 루밋에서는 NFC 태그로 그 조명을 찾아 찜하고, 집에서 카메라를 켜 같은 모델을 놓아볼 수 있습니다. 구매할 때는 장바구니에 담은 가구를 한 번에 찾을 수 있는 매장까지 확인합니다.
