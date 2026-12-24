@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/IMG/디자인레퍼런스/기본 로고.png" alt="루밋 앱 아이콘"></p>
 
+[![Notion](https://img.shields.io/badge/Project_Documentation-554539?style=for-the-badge&logo=notion&logoColor=FAF8EF)](https://app.notion.com/p/moro913/Roomit-bf89ecf95b7182ec824781f26e73b95e)
+
 # Roomit · 루밋
 
 **사기 전에 내 방에 놓아보는 가구 쇼핑 앱**
@@ -9,6 +11,10 @@
 [기획 배경](#background) · [프로젝트 개요](#team) · [기술 스택](#stack) · [아키텍처](#architecture) · [기능 시연](#demo) · [핵심 기술](#implementation) · [트러블슈팅](#issues) · [ERD](#erd) · [프로젝트 구조](#structure) · [관련 문서](#docs)
 
 <a id="background"></a>
+
+<div align="center">
+
+</div>
 
 ## 01. 기획 배경
 
